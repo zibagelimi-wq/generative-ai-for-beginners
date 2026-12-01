@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ziba Qrochet — Haakpatronen om zelf te maken</title>
+  <meta name="description" content="Handgemaakte haakpatronen van Ziba Qrochet: tassen, kleding, amigurumi en meer. Direct te downloaden als PDF." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Aankondigingsbalk -->
+  <div class="announce">🧶 Direct downloaden na aankoop · PDF met foto's per stap · Nederlands &amp; Engels</div>
+
+  <!-- Navigatie -->
+  <header class="nav">
+    <a href="#top" class="logo">
+      <span class="logo-ball" aria-hidden="true"></span>
+      Ziba <em>Qrochet</em>
+    </a>
+    <nav class="nav-links">
+      <a href="#shop">Patronen</a>
+      <a href="#hoe">Hoe het werkt</a>
+      <a href="#over">Over mij</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="cart-btn" id="cartOpen" aria-label="Winkelmand openen">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">Haakpatronen · digitale download</p>
+      <h1>Haak het zelf,<br /><span>steek voor steek.</span></h1>
+      <p class="lead">Dezelfde tassen, bolero's en knuffels die je op mijn Instagram en YouTube ziet. Nu als duidelijk patroon, met foto's bij elke stap.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn btn-primary">Bekijk de patronen</a>
+        <a href="https://www.youtube.com/@zibaqrochet" target="_blank" rel="noopener" class="btn btn-ghost">▶ Kijk op YouTube</a>
+      </div>
+      <ul class="trust">
+        <li>⚡ Direct downloaden</li>
+        <li>📸 Stap-voor-stap foto's</li>
+        <li>💬 Hulp via Instagram-DM</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="blob"></div>
+      <div class="hero-card c1" id="heroCard1"></div>
+      <div class="hero-card c2" id="heroCard2"></div>
+      <div class="hero-card c3" id="heroCard3"></div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="shop" id="shop">
+    <div class="section-head">
+      <h2>Patronen</h2>
+      <p>Kies je volgende project. Elk patroon is een PDF die je meteen na betaling downloadt.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="tablist"></div>
+      <div class="toolbar-right">
+        <input type="search" id="search" placeholder="Zoek een patroon…" aria-label="Zoek een patroon" />
+        <select id="sort" aria-label="Sorteren">
+          <option value="featured">Uitgelicht</option>
+          <option value="price-asc">Prijs: laag → hoog</option>
+          <option value="price-desc">Prijs: hoog → laag</option>
+          <option value="level">Niveau: makkelijk eerst</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Geen patronen gevonden. Probeer een andere zoekterm.</p>
+  </section>
+
+  <!-- Hoe het werkt -->
+  <section class="how" id="hoe">
+    <div class="section-head">
+      <h2>Zo werkt het</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>Kies je patroon</h3><p>Voeg het toe aan je mandje en reken veilig af.</p></div>
+      <div class="step"><span>2</span><h3>Download de PDF</h3><p>Je krijgt de download-link direct op je scherm en in je mail.</p></div>
+      <div class="step"><span>3</span><h3>Pak je haaknaald</h3><p>Volg de stappen met foto's. Bij elk patroon hoort een gratis video op YouTube.</p></div>
+    </div>
+  </section>
+
+  <!-- Over mij -->
+  <section class="about" id="over">
+    <div class="about-art" aria-hidden="true" id="aboutArt"></div>
+    <div class="about-text">
+      <p class="eyebrow">Over mij</p>
+      <h2>Hoi, ik ben Ziba 👋</h2>
+      <p>Haken is mijn <em>ikigai</em>: het ding waar ik de tijd bij vergeet. Vanuit Nederland maak ik kleurrijke tassen, kleding en knuffels, en ik deel het proces op Instagram en YouTube.</p>
+      <p>Jullie vroegen in de reacties steeds om het patroon, dus hier zijn ze. Ik schrijf ze zo dat ook beginners ermee uit de voeten kunnen.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/zibaglm/" target="_blank" rel="noopener" class="social ig">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          @zibaglm
+        </a>
+        <a href="https://www.youtube.com/@zibaqrochet" target="_blank" rel="noopener" class="social yt">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
+          Ziba Qrochet
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="section-head"><h2>Veelgestelde vragen</h2></div>
+    <details><summary>Krijg ik een fysiek product?</summary><p>Nee, je koopt een digitaal patroon (PDF). Je haakt het product zelf. Er wordt niets opgestuurd.</p></details>
+    <details><summary>In welke taal zijn de patronen?</summary><p>Elk patroon is in het Nederlands en het Engels, met Amerikaanse haaktermen en een tabel met de Nederlandse/UK-termen.</p></details>
+    <details><summary>Ik ben beginner. Lukt dit mij?</summary><p>Kijk naar het niveau bij elk patroon. Patronen met "Beginner" gebruiken alleen basissteken, en ik leg ze uit met foto's.</p></details>
+    <details><summary>Mag ik verkopen wat ik met het patroon maak?</summary><p>Ja, handgemaakte stuks mag je kleinschalig verkopen. Vermeld dan "patroon: Ziba Qrochet". Het patroon zelf mag je niet delen of doorverkopen.</p></details>
+    <details><summary>Ik kom er niet uit, wat nu?</summary><p>Stuur me een DM op Instagram (@zibaglm) met een foto van waar je bent. Ik help je graag!</p></details>
+  </section>
+
+  <footer class="footer">
+    <div class="logo"><span class="logo-ball" aria-hidden="true"></span> Ziba <em>Qrochet</em></div>
+    <p>Handgemaakte haakpatronen · Gemaakt met liefde in Nederland 🇳🇱</p>
+    <p class="small">© <span id="year"></span> Ziba Qrochet · Patronen zijn voor persoonlijk gebruik</p>
+  </footer>
+
+  <!-- Product modal -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="icon-btn modal-close" data-close aria-label="Sluiten">✕</button>
+      <div class="modal-media" id="mMedia"></div>
+      <div class="modal-body">
+        <p class="eyebrow" id="mCat"></p>
+        <h3 id="mTitle"></h3>
+        <div class="price-row"><span class="price" id="mPrice"></span><span class="old" id="mOld"></span></div>
+        <div class="meta" id="mMeta"></div>
+        <p id="mDesc"></p>
+        <div class="tabs">
+          <button class="tab active" data-tab="incl">Wat je krijgt</button>
+          <button class="tab" data-tab="mat">Materialen</button>
+        </div>
+        <ul class="tab-panel" id="mIncl"></ul>
+        <ul class="tab-panel" id="mMat" hidden></ul>
+        <button class="btn btn-primary full" id="mAdd">In winkelmand</button>
+        <a class="video-link" id="mVideo" target="_blank" rel="noopener">▶ Bekijk de video op YouTube</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Winkelmand -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Je winkelmand</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Sluiten">✕</button>
+    </div>
+    <div class="drawer-items" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Totaal</span><strong id="cartTotal">€0,00</strong></div>
+      <button class="btn btn-primary full" id="checkout">Afrekenen</button>
+      <p class="small center">Digitale download · geen verzendkosten</p>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
